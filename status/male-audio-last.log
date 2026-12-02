@@ -164,3 +164,8 @@ job_status=failure
 finished_at=2026-12-01T08:34:23Z
 source_head=unavailable
 job_status=failure
+
+---
+finished_at=2026-12-02T15:09:51Z
+source_head=unavailable
+job_status=failure
