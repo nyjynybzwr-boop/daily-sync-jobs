@@ -234,3 +234,8 @@ job_status=failure
 finished_at=2026-12-16T08:41:26Z
 source_head=unavailable
 job_status=failure
+
+---
+finished_at=2026-12-17T00:18:16Z
+source_head=unavailable
+job_status=failure
